@@ -1,0 +1,388 @@
+{
+  "default": {
+    "topMenu": [
+      {
+        "name": "Support",
+        "icon": true,
+        "items": [
+          "Corporate Endorsement",
+          "Corporate Claims",
+          "Blogs on Business Insurance"
+        ]
+      },
+      {
+        "name": "Renewal",
+        "icon": true,
+        "items": [
+          "Renew Corporate Policy"
+        ]
+      },
+      {
+        "name": "Become an Agent",
+        "icon": false,
+        "items": []
+      },
+      {
+        "name": "Need Help?",
+        "icon": false,
+        "items": []
+      }
+    ],
+    "mainMenu": [
+      {
+        "name": "Employee Benefit",
+        "icon": true,
+        "items": [
+          "Employee Benefit Insurance",
+          "Employee's (Workmen's) Compensation Insurance",
+          "Group Health Insurance",
+          "Group Personal Accident"
+        ]
+      },
+      {
+        "name": "Marine Insurance",
+        "icon": true,
+        "items": [
+          "Marine Insurance",
+          "Marine Single Transit Insurance",
+          "Marine Open Insurance"
+        ]
+      },
+      {
+        "name": "Property Insurance",
+        "icon": true,
+        "items": [
+          "Property Insurance",
+          "Fire Insurance (Upto 5 crore)",
+          "Fire Insurance (5 crore to 50 crore)",
+          "Building Insurance",
+          "Shop Insurance",
+          "Risk Management"
+        ]
+      },
+      {
+        "name": "Liability Insurance",
+
+        "icon": true,
+        "items": [
+          "Liability Insurance",
+          "Professional Indemnity Policy For Doctors & Medical Practitioners",
+          "Professional Indemnity For Chartered Accountants",
+          "Corporate Cyber Insurance",
+          "Directors & Officers Insurance",
+          "Comprehensive General Liability Insurance"
+        ]
+      },
+      {
+        "name": "Engineering Insurance",
+
+        "icon": true,
+        "items": [
+          "Engineering Insurance",
+          "Contractor's All Risk",
+          "Contractor’s Plant & Machinery Insurance",
+          "Erection All Risk"
+        ]
+      },
+      {
+        "name": "Other Insurance",
+
+        "icon": true,
+        "items": [
+          "Drone Insurance",
+          "Event Insurance"
+        ]
+      }
+    ]
+  },
+
+  "workmens-compensation-policy": {
+    "topMenu": [
+      {
+        "name": "Become an Agent",
+        "icon": false,
+        "items": []
+      },
+      {
+        "name": "Renewal",
+        "icon": true,
+        "items": [
+          "Renew Corporate Policy"
+        ]
+      },
+      {
+        "name": "Support",
+        "icon": true,
+        "items": [
+          "Corporate Endorsement",
+          "Marine Transit (Inland) Endorsement",
+          "Employee's (Workmen's) Compensation Endorsement",
+          "Corporate Claims",
+          "Blogs on Business Insurance"
+        ]
+      }
+    ],
+    "mainMenu": [
+      
+      {
+        "name": "Employee Benefit",
+      
+        "icon": true,
+        "items": [
+          "Employee Benefit Insurance",
+          "Employee's (Workmen's) Compensation Insurance",
+          "Group Health Insurance",
+          "Group Personal Accident"
+        ]
+      },
+      {
+        "name": "Marine Insurance",
+        "icon": true,
+        "items": [
+          "Marine Insurance",
+          "Marine Single Transit Insurance",
+          "Marine Open Insurance"
+        ]
+      },
+      {
+        "name": "Property Insurance",
+        "icon": true,
+        "items": [
+          "Property Insurance",
+          "Fire Insurance",
+          "Fire Insurance (Upto 5 crore)",
+          "Fire Insurance (5 crore to 50 crore)",
+          "Building Insurance",
+          "Shop Insurance",
+          "Risk Management"
+        ]
+      },
+      {
+        "name": "Liability Insurance",
+        "icon": true,
+        "items": [
+          "Liability Insurance",
+          "Professional Indemnity Policy For Doctors & Medical Practitioners",
+          "Professional Indemnity For Chartered Accountants",
+          "Public Liability Insurance",
+          "Corporate Cyber Insurance",
+          "Directors & Officers Insurance",
+          "Comprehensive General Liability Insurance"
+        ]
+      },
+      {
+        "name": "Engineering Insurance",
+        "icon": true,
+        "items": [
+          "Engineering Insurance",
+          "Contractor's All Risk",
+          "Contractor’s Plant & Machinery Insurance",
+          "Erection All Risk"
+        ]
+      },
+      {
+        "name": "Other Insurance",
+        "icon": true,
+        "items": [
+          "Drone Insurance",
+          "Event Insurance"
+        ]
+      }
+    ]
+  },
+  
+  "group-health-insurance": {
+    "topMenu": [
+      {
+        "name": "Become an Agent",
+        "icon": false,
+        "items": []
+      },
+      {
+        "name": "Renewal",
+        "icon": true,
+        "items": [
+          "Renew Corporate Policy"
+        ]
+      },
+      {
+        "name": "Support",
+        "icon": true,
+        "items": [
+          "Corporate Endorsement",
+          "Group Health Insurance Endorsement",
+          "Corporate Claims",
+          "Blogs on Business Insurance"
+        ]
+      }
+    ],
+    "mainMenu": [
+      {
+        "name": "Employee Benefit",
+        "icon": true,
+        "items": [
+          "Employee Benefit Insurance",
+          "Group Health Insurance",
+          "Employee's (Workmen's) Compensation Insurance",
+          "Group Personal Accident"
+        ]
+      },
+      {
+        "name": "Marine Insurance",
+        "icon": true,
+        "items": [
+          "Marine Insurance",
+          "Marine Single Transit Insurance",
+          "Marine Open Insurance"
+        ]
+      },
+      {
+        "name": "Property Insurance",
+        "icon": true,
+        "items": [
+          "Property Insurance",
+          "Fire Insurance",
+          "Fire Insurance (Upto 5 crore)",
+          "Fire Insurance (5 crore to 50 crore)",
+          "Building Insurance",
+          "Shop Insurance",
+          "Risk Management"
+        ]
+      },
+      {
+        "name": "Liability Insurance",
+        "icon": true,
+        "items": [
+          "Liability Insurance",
+          "Professional Indemnity Policy For Doctors & Medical Practitioners",
+          "Professional Indemnity For Chartered Accountants",
+          "Public Liability Insurance",
+          "Corporate Cyber Insurance",
+          "Directors & Officers Insurance",
+          "Comprehensive General Liability Insurance"
+        ]
+      },
+      {
+        "name": "Engineering Insurance",
+        "icon": true,
+        "items": [
+          "Engineering Insurance",
+          "Contractor's All Risk",
+          "Contractor’s Plant & Machinery Insurance",
+          "Erection All Risk"
+        ]
+      },
+      {
+        "name": "Other Insurance",
+        "icon": true,
+        "items": [
+          "Drone Insurance",
+          "Event Insurance"
+        ]
+      }
+    ]
+  },
+  
+
+
+  "fire-insurance": {
+    "topMenu": [
+      {
+        "name": "Become an Agent",
+        "icon": false,
+        "items": []
+      },
+      {
+        "name": "Renewal",
+        "icon": true,
+        "items": [
+          "Renew Corporate Policy"
+        ]
+      },
+      {
+        "name": "Support",
+        "icon": true,
+        "items": [
+          "Corporate Endorsement",
+          "Fire Insurance Endorsement",
+          "Corporate Claims",
+          "Blogs on Business Insurance"
+        ]
+      }
+    ],
+
+    "mainMenu": [
+      {
+        "name": "Property Insurance",
+        "icon": true,
+        "items": [
+          "Property Insurance",
+          "Fire Insurance",
+          "Fire Insurance (Upto ₹5 Crore)",
+          "Fire Insurance (₹5 Crore to ₹50 Crore)",
+          "Building Insurance",
+          "Shop Insurance",
+          "Risk Management"
+        ]
+      },
+
+      {
+        "name": "Employee Benefit",
+        "icon": true,
+        "items": [
+          "Employee Benefit Insurance",
+          "Group Health Insurance",
+          "Employee's (Workmen's) Compensation Insurance",
+          "Group Personal Accident"
+        ]
+      },
+
+      {
+        "name": "Marine Insurance",
+        "icon": true,
+        "items": [
+          "Marine Insurance",
+          "Marine Single Transit Insurance",
+          "Marine Open Insurance"
+        ]
+      },
+
+      {
+        "name": "Liability Insurance",
+        "icon": true,
+        "items": [
+          "Liability Insurance",
+          "Professional Indemnity Policy For Doctors & Medical Practitioners",
+          "Professional Indemnity For Chartered Accountants",
+          "Public Liability Insurance",
+          "Corporate Cyber Insurance",
+          "Directors & Officers Insurance",
+          "Comprehensive General Liability Insurance"
+        ]
+      },
+
+      {
+        "name": "Engineering Insurance",
+        "icon": true,
+        "items": [
+          "Engineering Insurance",
+          "Contractor's All Risk",
+          "Contractor’s Plant & Machinery Insurance",
+          "Erection All Risk Insurance"
+        ]
+      },
+
+      {
+        "name": "Other Insurance",
+        "icon": true,
+        "items": [
+          "Drone Insurance",
+          "Event Insurance"
+        ]
+      }
+    ]
+  }
+
+
+
+}

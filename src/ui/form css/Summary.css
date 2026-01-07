@@ -1,0 +1,196 @@
+/* ===============================
+   FIRE INSURANCE - SUMMARY
+   Premium Breakdown & Submission
+================================ */
+
+.fire-summary {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(20px);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    position: sticky;
+    top: 20px;
+}
+
+.fire-summary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.fire-summary-header h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+}
+
+.success-badge {
+    background: linear-gradient(135deg, #4caf50 0%, #66bb6a 100%);
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Summary Details */
+.fire-summary-details {
+    margin-bottom: 16px;
+}
+
+.fire-summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.fire-summary-row:last-child {
+    border-bottom: none;
+}
+
+.fire-summary-row .label {
+    font-size: 14px;
+    color: #666;
+    font-weight: 500;
+}
+
+.fire-summary-row .value {
+    font-size: 14px;
+    color: #1a1a1a;
+    font-weight: 600;
+}
+
+/* Divider */
+.fire-divider {
+    border: none;
+    border-top: 2px solid rgba(243, 111, 33, 0.1);
+    margin: 16px 0;
+}
+
+/* Premium Breakdown */
+.fire-premium-breakdown {
+    margin-bottom: 16px;
+}
+
+.fire-premium-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.fire-premium-row span:last-child {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Total */
+.fire-total {
+    background: linear-gradient(135deg, rgba(243, 111, 33, 0.08) 0%, rgba(255, 140, 66, 0.08) 100%);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.fire-total h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #666;
+    margin: 0 0 8px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.fire-total h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #f36f21;
+    margin: 0;
+    background: linear-gradient(135deg, #f36f21 0%, #ff8c42 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Spinner */
+.spinner {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin-right: 8px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Success Message */
+.success-message {
+    text-align: center;
+    font-size: 13px;
+    color: #4caf50;
+    margin-top: 12px;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.6;
+    }
+}
+
+/* Button States */
+.fire-summary .fire-btn-primary {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.fire-summary .fire-btn-primary:disabled {
+    cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .fire-summary {
+        position: static;
+        margin-top: 20px;
+    }
+
+    .fire-total h2 {
+        font-size: 28px;
+    }
+}

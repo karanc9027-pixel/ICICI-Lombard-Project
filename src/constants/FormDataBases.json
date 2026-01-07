@@ -1,0 +1,148 @@
+{
+  "marineQuotes": [
+    {
+      "id": "71a2",
+      "mobile": "7666666666",
+      "email": "k@gmail.com",
+      "company": "jghja",
+      "pincode": "413114",
+      "commodity": "as",
+      "cargoSum": "as",
+      "currency": "INR",
+      "customDuty": "",
+      "previousClaim": "No",
+      "coverType": "single",
+      "shipmentType": "domestic",
+      "createdAt": "2025-12-18T12:18:58.508Z"
+    }
+  ],
+
+
+
+  
+  "workmenQuotes": [
+    {
+      "id": "9aa6",
+      "mobile": "9975829027",
+      "email": "karanc9027@gmail.com",
+      "company": "MayarGroup",
+      "pincode": "413114",
+      "industry": "Engineering workshop & Fabrication works (Above 9 meters)",
+      "skilledCount": "6",
+      "skilledSalary": "600",
+      "semiSkilledCount": "23",
+      "semiSkilledSalary": "500",
+      "unSkilledCount": "2",
+      "unSkilledSalary": "300",
+      "policyPeriod": "1",
+      "claimStatus": "no",
+      "createdAt": "2025-12-18T13:39:50.728Z"
+    },
+    {
+      "id": "8684",
+      "mobile": "7666666666",
+      "email": "karanc9027@gmail.com",
+      "company": "Mayra",
+      "pincode": "413114",
+      "industry": "Builders - construction incl civil constructions",
+      "skilledCount": "6",
+      "skilledSalary": "111",
+      "semiSkilledCount": "23",
+      "semiSkilledSalary": "222",
+      "unSkilledCount": "1",
+      "unSkilledSalary": "300",
+      "policyPeriod": "1",
+      "claimStatus": "no",
+      "createdAt": "2026-01-06T14:50:13.948Z"
+    }
+  ],
+
+
+
+
+  "groupHealthQuotes": [
+    {
+      "id": "892b",
+      "company": "MayraGroup.PTV.LTD",
+      "pincode": "413114",
+      "email": "karanc9027@gmail.com",
+      "mobile": "9975829027",
+      "firstTime": "yes",
+      "employees": 7,
+      "familyDefinition": "Employee + Family",
+      "sumInsured": "500000",
+      "selectedPlan": {
+        "id": "gold",
+        "name": "Gold",
+        "sumInsured": "₹1,00,000",
+        "premium": "₹19,239",
+        "features": [
+          "Ambulance ₹1,000",
+          "Room rent 1–2%",
+          "No sub-limit"
+        ]
+      }
+    },
+    {
+      "id": "c69d",
+      "company": "Mayra",
+      "pincode": "413114",
+      "email": "karanc9027@gmail.com",
+      "mobile": "7666666666",
+      "firstTime": "yes",
+      "employees": 12,
+      "familyDefinition": "Employee + Family",
+      "sumInsured": "200000",
+      "selectedPlan": {
+        "id": "elite",
+        "name": "Elite",
+        "sumInsured": "₹1,00,000",
+        "premium": "₹1,53,023",
+        "features": [
+          "Ambulance ₹3,000",
+          "No room rent limit",
+          "Maternity covered"
+        ]
+      }
+    }
+  ],
+  "FireInsurance": [
+    {
+      "id": "5769",
+      "leadDetails": {
+        "mobile": "9975829027",
+        "companyName": "kanishka",
+        "pincode": "413114",
+        "email": "karanc9028@gmail.com",
+        "agreeTnc": true,
+        "whatsappOptIn": true
+      },
+      "occupancyDetails": {
+        "propertyUse": "Shop",
+        "occupation": "Bookstore",
+        "ownership": "Owner"
+      },
+      "selectedPlan": "Premium",
+      "premium": {
+        "base": 2725,
+        "additional": 1038,
+        "subtotal": 3763,
+        "gst": 677,
+        "total": 4440,
+        "benefits": [
+          "Fire and lightning",
+          "Earthquake",
+          "Natural disasters",
+          "Theft & Burglary",
+          "Money in Safe",
+          "Cash in transit",
+          "Glass breakage",
+          "Neon sign / Glow sign",
+          "Public liability"
+        ]
+      },
+      "submittedAt": "2026-01-06T14:40:39.238Z",
+      "status": "pending"
+    }
+  ]
+}

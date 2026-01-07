@@ -1,0 +1,42 @@
+{
+  "fireInsurance": {
+    "title": "Fire Insurance",
+    "subtitle": "Shield your business!",
+    "stats": {
+      "policiesIssued": {
+        "label": "42 lakh+ Policies issued*",
+        "icon": "/images/fire/policy.svg"
+      },
+      "marketLeader": {
+        "label": "One of the Market leaders in the private sector#",
+        "icon": "src/assets/icons/FireInsurence/win-icon-1.svg"
+      }
+    },
+    "highlights": [
+      {
+        "text": "Easy claim process",
+        "icon": "src/assets/icons/FireInsurence/Easy-claim-process-1.svg"
+      },
+      {
+        "text": "Instant policy generation",
+        "icon": "src/assets/icons/FireInsurence/Instant-policy-1.svg"
+      },
+      {
+        "text": "Covers burglary@",
+        "icon": "src/assets/icons/FireInsurence/Covers-burglary-and-theft-1.svg"
+      },
+      {
+        "text": "Coverage for loss in stock",
+        "icon": "src/assets/icons/FireInsurence/Covers-for-stock-and-content-1.svg"
+      },
+      {
+        "text": "Covers up to 50 crores",
+        "icon": "src/assets/icons/FireInsurence/Covers-for-loss-of-cash.svg"
+      },
+      {
+        "text": "Covers natural and man-made calamities",
+        "icon": "src/assets/icons/FireInsurence/Covers-natural-and-manmade-calamities.svg"
+      }
+    ]
+  }
+}

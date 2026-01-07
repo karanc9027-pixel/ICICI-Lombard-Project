@@ -1,0 +1,494 @@
+{
+  "groupHealthBannerData": {
+    "title": "Group health insurance",
+    "highlights": [
+      {
+        "icon": "src/assets/icons/Group_Health_Insurance/craft-plan.svg",
+        "text": "Exclusively crafted health plans for your employees"
+      },
+      {
+        "icon": "src/assets/icons/Group_Health_Insurance/affor-customise.svg",
+        "text": "Simple, affordable, and customized insurance"
+      }
+    ],
+    "stats": [
+      {
+        "value": "40,000+",
+        "label": "Policies issued"
+      },
+      {
+        "value": "1.8 Cr+",
+        "label": "Lives insured"
+      },
+      {
+        "value": "99.49%",
+        "label": "Claims settled"
+      }
+    ],
+    "statsNote": "As on December 31, 2023",
+    "existingCustomer": {
+      "title": "Are you an existing customer?",
+      "subtitle": "For more queries, click here",
+      "image": "src/assets/images/Group-health-insurance/group-health-banner.svg"
+    }
+  },
+  "overview": {
+    "heading": "What is group health insurance?",
+    "description": [
+      "Group health insurance is a type of policy designed to cover a group of individuals under a single plan, most often the employees of a company or members of an organisation.",
+      "One of the key advantages of group health insurance is its affordability. Compared to individual health insurance, the premium is usually lower, making it a cost-effective solution for both employers and employees.",
+      "Most group health insurance policies offer wide-ranging benefits. Coverage generally includes hospitalisation, surgical treatments, medicines, and even expenses incurred after hospital discharge for a certain period. Some plans also extend coverage to outpatient treatments, further enhancing their value."
+    ],
+    "readMore": [
+      "Another key benefit is that a group health insurance policy does not exclude pre-existing conditions.",
+      "For many companies, offering group health insurance is a standard part of their employee benefits package.",
+      "At ICICI Lombard, we provide customised, budget-friendly, and comprehensive group health insurance plans."
+    ],
+    "image":"src/assets/images/Group-health-insurance/Group-familys.svg"
+  },
+
+
+ "importanceSection": {
+    "heading": "Why is group health insurance important for employers and employees?",
+    "subHeading": "Here's how a group health insurance policy benefits employers and employee:",
+    "tabs": [
+      {
+        "id": "employees",
+        "label": "For Employees",
+        "icons": {
+          "normal": "src/assets/images/Group-health-insurance/employers-normal.svg",
+          "active": "src/assets/images/Group-health-insurance/employees-active.svg"
+
+        },
+        "content": {
+          "columns": [
+            {
+              "items": [
+                {
+                  "title": "Extensive coverage",
+                  "description": "Many group health insurance plans offer extensive coverage to you and your family. This ensures access to vital healthcare services without significant out-of-pocket expenses."
+                },
+                {
+                  "title": "No waiting period",
+                  "description": "With corporate health insurance, there is no waiting period. The coverage starts as soon as you enroll. It ensures you do not have to bear hospitalisation expenses for certain conditions personally."
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "title": "Coverage for family at zero cost",
+                  "description": "With a group health insurance policy, you can extend coverage to your entire family hassle-free. This weeds out the need to purchase separate policies for each family member, leading to significant cost savings."
+                },
+                {
+                  "title": "Preventive care services",
+                  "description": "Several group health insurance plans offer coverage for preventive care services at little to no cost. This encourages employees to actively maintain their health and well-being. It reduces the likelihood of more serious health ailments in the future."
+                }
+              ]
+            }
+          ]
+        }
+      },{
+        "id": "employers",
+        "label": "For Employers",
+        "icons": {
+          "active": "src/assets/images/Group-health-insurance/employees-active.svg",
+          "normal": "src/assets/images/Group-health-insurance/employers-normal.svg"
+
+        },
+        "content": {
+          "columns": [
+            {
+              "items": [
+                {
+                  "title": "Cost-effective coverage",
+                  "description": "Group health medical insurance plans generally command lower premiums than individual plans. This is because risk is distributed across a broader pool of employees. This makes a group health insurance policy cost-effective for employers, especially for small and medium-sized companies."
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "title": "Tax Benefits",
+                  "description": "Contributions towards corporate health insurance premiums qualify for tax deduction under section 37(1) of the Income Tax Act. This results in a substantial reduction in your tax liability."
+                }
+              ]
+            }
+          ]
+        }
+      }
+      
+    ],
+    "defaultActiveTab": "employees"
+  },
+
+ 
+
+ "whoShouldBuy": {
+    "heading": "Who should buy group health insurance?",
+    "description": "It is vital for organisations of all sizes, ranging from small, medium-sized enterprises to large corporations.",
+    "businessTypes": [
+      {
+        "type": "Small businesses",
+        "employeeRange": "20 to 50 employees",
+        "icon": "src/assets/icons/Group_Health_Insurance/small-business.svg",
+        "shortText": "Group health insurance can offer multiple benefits for small businesses with approximately 20 to 50 employees.",
+        "fullText": "These companies often have limited resources and may not have the financial flexibility to provide extensive health benefits. Group health insurance allows them to offer cost-effective healthcare solutions, helping attract and retain top talent while boosting employee satisfaction and loyalty."
+      },
+      {
+        "type": "Medium businesses",
+        "employeeRange": "Up to 250 employees",
+        "icon": "src/assets/icons/Group_Health_Insurance/medium-business.svg",
+        "shortText": "Medium-sized firms with around 250 employees benefit significantly from corporate health insurance.",
+        "fullText": "While they have more resources than small businesses, they still face challenges in providing competitive benefits. Group insurance enables structured healthcare coverage without high costs."
+      },
+      {
+        "type": "Large businesses",
+        "employeeRange": "More than 250 employees",
+        "icon": "src/assets/icons/Group_Health_Insurance/large-business.svg",
+        "shortText": "Large businesses with more than 250 employees rely on group mediclaim policies.",
+        "fullText": "It forms a core part of employee wellness initiatives, promotes a healthy workforce, and supports long-term organisational growth and sustainability."
+      }
+    ]
+  },
+
+  "features": {
+    "heading": "Features of ICICI Lombard’s Group Health Insurance Policy",
+    "list": [
+      {
+        "title": "10,200+ network hospitals",
+        "icons":"src/assets/icons/Group_Health_Insurance/network-hospitals.svg",
+        "description": "We have 10,200+ network hospitals across India where your employees can get cashless treatment. We have tied up with leading health institutions across India. Whether your employees reside in urban centers or remote locations, they are likely to find flexibility to provide extensive health benefits to their employees."
+      },
+      {
+        "title": "Tele consultations",
+        "icons":"src/assets/icons/Group_Health_Insurance/tele-consult.svg",
+        "description": "This is another significant benefit of our group health insurance policy. We offer unlimited general physical consultations for routine health issues by a qualified doctor. Your employees can avail of this facility by dialling +91 124 4498757. challenges when providing competitive benefits packages to employees. Group health insurance enables them to provide robust healthcare coverage without incurring high costs."
+      },
+      {
+        "title": "Health assistance services",
+        "icons":"src/assets/icons/Group_Health_Insurance/health-services.svg",
+        "description": "Our group health insurance policy goes beyond covering medical expenses by offering health assistance services. This service supports you in all your health-related needs. Whether searching for a specialist, scheduling an appointment with essential cog in the wheel of their benefits package. They often use it as part of their broader employee wellness initiatives to promote a healthy workforce. This policy goes a long way in helping them scale their business and evolve as a dominant player. After all, a healthy workforce is imperative for an organisation’s growth and sustainability."
+      },
+      {
+        "title": "In-house claims processing",
+        "icons":"src/assets/icons/Group_Health_Insurance/house-claims.svg",
+        "description": "One of the standout features of our group medical insurance policy is the provision for cashless settlement. By seeking treatment at our network of hospitals, your employees can avail the necessary medical services immediately without having to depend on any third-party administrator."
+      },
+      {
+        "title": "Wellness programmes",
+        "icons":"src/assets/icons/Group_Health_Insurance/wellness-program.svg",
+        "description": "Our group medical insurance policy allows your workforce to choose a range of wellness plans to suit their needs. These plans promote proactive health management and focus on preventive care and overall well-being."
+      }
+    ]
+  }
+  ,
+  "coverageSection": {
+    "heading": "What is covered under a group health insurance policy?",
+    "description": "Our group health insurance provides comprehensive coverage to safeguard employees against medical expenses and ensure peace of mind.",
+    "coverages": [
+      {
+        "id": 1,
+        "title": "Pre and post-hospitalisation",
+        "description": "Covers medical expenses incurred before hospital admission and after discharge. This includes diagnostic tests, consultations, medications, and follow-up treatments related to the hospitalisation."
+      },
+      {
+        "id": 2,
+        "title": "Pre-existing diseases",
+        "description": "Provides coverage for pre-existing diseases from day one, ensuring employees with prior health conditions receive financial protection and uninterrupted healthcare support."
+      },
+      {
+        "id": 3,
+        "title": "Maternity expenses",
+        "description": "Covers maternity-related expenses, including pre-natal and post-natal care. The policy also offers coverage for the newborn from day one, reducing financial stress for growing families."
+      },
+      {
+        "id": 4,
+        "title": "In-patient department expenses",
+        "description": "Covers expenses incurred during hospitalisation for a minimum stay of 24 hours, including room rent, doctor’s fees, surgical procedures, diagnostic tests, and medicines administered."
+      },
+      {
+        "id": 5,
+        "title": "Ambulance charges",
+        "description": "Covers ambulance expenses incurred during medical emergencies. Charges may vary based on distance, type of ambulance, and medical support required."
+      },
+      {
+        "id": 6,
+        "title": "Day care expenses",
+        "description": "Covers treatments and procedures that require hospitalisation for less than 24 hours, such as minor surgeries and advanced medical procedures, ensuring holistic healthcare coverage."
+      }
+    ]
+  },
+  "comparisonSection": {
+    "heading": "Difference between group health insurance and individual health plan",
+    "description": "The table below highlights the key differences between group health insurance and individual health plans across various parameters.",
+    "comparisonTable": [
+      {
+        "aspect": "Meaning",
+        "groupHealthInsurance": "Covers a group of people under a single policy",
+        "individualHealthPlan": "Covers a single individual under a personal policy"
+      },
+      {
+        "aspect": "Who is insured?",
+        "groupHealthInsurance": "Employees and their family members",
+        "individualHealthPlan": "Only the individual policyholder"
+      },
+      {
+        "aspect": "Purchaser and premium payment",
+        "groupHealthInsurance": "Purchased and paid for by the employer",
+        "individualHealthPlan": "Purchased and paid for by the individual"
+      },
+      {
+        "aspect": "Control over plan",
+        "groupHealthInsurance": "Limited control over coverage and policy features",
+        "individualHealthPlan": "Full control over coverage, add-ons, and sum insured"
+      },
+      {
+        "aspect": "Coverage for pre-existing diseases",
+        "groupHealthInsurance": "Covered from day one",
+        "individualHealthPlan": "Usually covered after a waiting period of a few months or years"
+      },
+      {
+        "aspect": "No claims bonus",
+        "groupHealthInsurance": "Not available",
+        "individualHealthPlan": "Available for claim-free years"
+      },
+      {
+        "aspect": "Coverage duration",
+        "groupHealthInsurance": "Valid as long as the individual is employed with the company",
+        "individualHealthPlan": "Needs to be renewed annually"
+      }
+    ]
+  },
+
+   "buyPolicySection": {
+    "heading": "How to buy group health insurance policy from ICICI Lombard?",
+    "description": "Follow these simple steps to purchase a group health insurance policy for your organisation.",
+    "bannerImage": {
+      "src": "src/assets/images/Group-health-insurance/rules-policy.svg",
+      "alt": "Buy group health insurance from ICICI Lombard"
+    },
+    "steps": [
+      {
+        "step": 1,
+        "title": "Enter corporate details",
+        "description": "Start by entering your corporate details on the ICICI Lombard group health insurance page."
+      },
+      {
+        "step": 2,
+        "title": "Provide contact information",
+        "description": "Enter your mobile number, pin code, email ID, and the name of your company to proceed further."
+      },
+      {
+        "step": 3,
+        "title": "Proceed to buy",
+        "description": "Click on the ‘Proceed To Buy’ button to move ahead with the policy purchase."
+        
+      },
+      {
+        "step": 4,
+        "title": "Complete policy purchase",
+        "description": "Follow the on-screen instructions to complete the policy buying process successfully."
+      }
+    ]
+  },
+  "claimProcessSection": {
+    "heading": "What is the claiming process for a group health insurance policy?",
+    "description": "The claim process for a group health insurance policy is simple and hassle-free. Follow the steps below to ensure a smooth claim experience.",
+    "image": {
+      "src": "src/assets/images/Group-health-insurance/claiming-process.svg",
+      "alt": "Group health insurance claim process"
+    },
+    "steps": [
+      {
+        "step": 1,
+        "title": "Inform the insurer",
+        "description": "Inform the insurer promptly using the available communication channels. The earlier the intimation, the smoother the claim process."
+      },
+      {
+        "step": 2,
+        "title": "Submit claim documents",
+        "description": "Submit the duly filled claim form along with required documents such as medical reports, bills, prescriptions, and discharge summaries."
+      },
+      {
+        "step": 3,
+        "title": "Claim processing and settlement",
+        "description": "The insurance company processes the claim based on the submitted documents and the policy’s terms and conditions."
+      }
+    ],
+    "note": "Ensure you are familiar with your insurer’s claim process after purchasing the group health insurance policy."
+  },
+
+  "documentsSection": {
+    "category": "Group health insurance",
+    "ctaTitle": "Buy group health insurance policy",
+    "heading": "Documents required for buying group health insurance policy",
+    "description": "To purchase a group health medical insurance policy, you need to submit certain basic and essential documents. The commonly required documents are listed below.",
+    "image":"src/assets/images/Group-health-insurance/brouchers.svg",
+    
+    "documents": [
+      {
+        "id": 1,
+        "title": "Address and identity proof",
+        "description": "Valid address and identity proof such as voter’s ID card, Aadhaar card, passport, or driving licence."
+      },
+      {
+        "id": 2,
+        "title": "PAN card",
+        "description": "Copy of the PAN card of the business or authorised signatory."
+      },
+      {
+        "id": 3,
+        "title": "Income proof",
+        "description": "Income proof of the business, including Income Tax Returns (ITR)."
+      },
+      {
+        "id": 4,
+        "title": "Business registration proof",
+        "description": "Copy of the business registration certificate or incorporation document."
+      },
+      {
+        "id": 5,
+        "title": "Photographs",
+        "description": "Recent passport-size or stamp-size photographs, as required."
+      },
+      {
+        "id": 6,
+        "title": "Employee details",
+        "description": "Employee-related information such as employee count, age details, and dependent information."
+      }
+    ],
+    "note": "Check with the insurer for any additional documents that may be required. Ensure all submitted documents are clear, legible, and complete. Failure to provide the requested documents may result in rejection of the application."
+  },
+
+  "articlesSection": {
+    "heading": "ICICI Lombard Group Health Insurance Articles",
+    "description": "Explore expert insights, practical guides, and industry trends related to group and individual health insurance.",
+    "articles": [
+      {
+        "image":"src/assets/images/Group-health-insurance/GHIEssentialForTechStartup.png",
+        "title": "How to build effective employee wellness programs in Indian workplaces",
+        "slug": "build-effective-employee-wellness-programs-india",
+        "category": "Employee Wellness",
+        "publishDate": "19 Jun 2025",
+        "excerpt": "A well-crafted employee wellness program promotes healthier, happier, and more productive teams. This guide explores best practices, real examples, and the role of group health insurance in Indian workplaces."
+      },
+
+      {
+        "image":"src/assets/images/Group-health-insurance/DiffBetGroupHealthInsuranceVsIndividualHealthInsuranceCoverage.svg",
+        "title": "Difference between group and individual health insurance",
+        "slug": "difference-between-group-and-individual-health-insurance",
+        "category": "Health Insurance Comparison",
+        "publishDate": "09 Jun 2025",
+        "excerpt": "Group and individual health insurance serve different needs. This blog outlines their key differences to help you choose the right coverage for your lifestyle and healthcare priorities."
+      },
+      {
+        "image":"src/assets/images/Group-health-insurance/StratGHI.png",
+        "title": "Why you should have an individual health insurance in India",
+        "slug": "why-you-should-have-individual-health-insurance-india",
+        "category": "Individual Health Insurance",
+        "publishDate": "09 Jun 2025",
+        "excerpt": "Relying only on group health insurance may leave you vulnerable when you change jobs. An individual health insurance plan ensures continuous, customisable, and long-term protection."
+      }
+    ],
+    "cta": {
+      "label": "Read more articles",
+      "url": "/articles/group-health-insurance"
+    }
+  },
+
+  
+  "faqSection": {
+    "heading": "Frequently asked questions - Group health insurance policy",
+    "categories": [
+      {
+        "category": "Generic",
+        "faqs": [
+          {
+            "question": "What is group health insurance?",
+            "answer": "Group health insurance is a medical insurance policy that covers a group of people, usually employees of an organisation, under a single policy."
+          },
+          {
+            "question": "Who can buy a group health insurance policy?",
+            "answer": "Employers, organisations, startups, SMEs, and large corporations with a minimum required number of employees can buy a group health insurance policy."
+          },
+          {
+            "question": "Who all can be covered under group health insurance?",
+            "answer": "Employees along with their dependents such as spouse, children, and sometimes parents can be covered under a group health insurance policy."
+          }
+        ]
+      },
+      {
+        "category": "Cover",
+        "faqs": [
+          {
+            "question": "Does group health insurance cover pre-existing diseases?",
+            "answer": "Yes, group health insurance generally covers pre-existing diseases from day one, subject to policy terms and conditions."
+          },
+          {
+            "question": "Is maternity covered under group health insurance?",
+            "answer": "Yes, most group health insurance policies offer maternity coverage, including pre and post-natal expenses, depending on the plan chosen."
+          },
+          {
+            "question": "Is COVID-19 covered under group health insurance?",
+            "answer": "Yes, COVID-19 is covered under group health insurance policies, subject to a minimum 24-hour hospitalisation requirement."
+          }
+        ]
+      },
+      {
+        "category": "Premium",
+        "faqs": [
+          {
+            "question": "Who pays the premium for group health insurance?",
+            "answer": "The employer usually pays the premium for group health insurance. In some cases, employees may contribute partially."
+          },
+          {
+            "question": "How is the premium calculated for group health insurance?",
+            "answer": "Premium depends on factors such as number of employees, age demographics, sum insured, coverage benefits, and past claim experience."
+          },
+          {
+            "question": "Can employers reduce group health insurance premiums?",
+            "answer": "Yes, employers can reduce premiums by opting for co-payments, choosing optimal sum insured, promoting employee wellness, and maintaining a good claim ratio."
+          }
+        ]
+      },
+      {
+        "category": "Claims",
+        "faqs": [
+          {
+            "question": "How can a claim be made under group health insurance?",
+            "answer": "Claims can be made through cashless treatment at network hospitals or through reimbursement by submitting claim documents after treatment."
+          },
+          {
+            "question": "What documents are required for filing a claim?",
+            "answer": "Documents such as claim form, hospital bills, medical reports, prescriptions, and discharge summary are required."
+          },
+          {
+            "question": "How long does it take to settle a group health insurance claim?",
+            "answer": "Claim settlement timelines depend on document submission and verification, as per the insurer’s claim process."
+          }
+        ]
+      },
+      {
+        "category": "Policy",
+        "faqs": [
+          {
+            "question": "How long is a group health insurance policy valid?",
+            "answer": "A group health insurance policy is typically valid for one year and needs to be renewed annually."
+          },
+          {
+            "question": "What happens to group health insurance when an employee leaves the company?",
+            "answer": "Coverage usually ends when the employee exits the organisation, unless portability or conversion options are offered."
+          },
+          {
+            "question": "Can a group health insurance policy be customised?",
+            "answer": "Yes, group health insurance policies can be customised based on employer requirements, such as coverage limits and add-on benefits."
+          }
+        ]
+      }
+    ]
+  }
+
+
+
+}
